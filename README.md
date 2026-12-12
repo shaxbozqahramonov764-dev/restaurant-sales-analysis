@@ -73,8 +73,6 @@ The original dataset contains 17,534 transaction records, including:
 - Annual performance comparison
 - Sales analysis by day of the week
 - Monthly revenue growth rates
-- Top 10 products by revenue
-- Pareto analysis
 
 ## Key Findings
 
